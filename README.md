@@ -1,4 +1,4 @@
-<p align="center">Pragmatic Software Engineer, Full-Stack Developer, Curious Tinkerer, Trial &amp; Error Enthusiast</p>
+<p align="center">Pragmatic Software Engineer&nbsp;&nbsp;·&nbsp;&nbsp;Product-Minded Developer&nbsp;&nbsp;·&nbsp;&nbsp;Curious Tinkerer&nbsp;&nbsp;·&nbsp;&nbsp;Trial &amp; Error Enthusiast</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" height="32" alt="PHP" title="PHP">&nbsp;&nbsp;
