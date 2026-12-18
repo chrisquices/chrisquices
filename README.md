@@ -7,6 +7,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css/css-original.svg" height="32" alt="CSS" title="CSS">&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" height="32" alt="Tailwind CSS" title="Tailwind CSS">&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" height="32" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" height="32" alt="Node.js" title="Node.js">&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" height="32" alt="Vue" title="Vue">&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/eslint/eslint-original.svg" height="32" alt="ESLint" title="ESLint">&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/phpstan/phpstan/2.4.x/website/src/images/logo.png" height="32" alt="PHPStan" title="PHPStan">&nbsp;&nbsp;
