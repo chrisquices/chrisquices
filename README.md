@@ -36,8 +36,8 @@
       <td align="center" width="190">
         <br>
         <a href="https://github.com/chrisquices/cli-supermotion">
-          <img src="https://raw.githubusercontent.com/chrisquices/cli-supermotion/main/src/images/logo.svg" height="48" alt="Supermotion"><br>
-          <strong>Supermotion</strong>
+          <img src="https://raw.githubusercontent.com/chrisquices/cli-supermotion/main/src/images/logo.svg" height="48" alt="SuperMotion"><br>
+          <strong>SuperMotion</strong>
         </a>
         <br><sub>Video enhancement</sub><br>&nbsp;
       </td>
