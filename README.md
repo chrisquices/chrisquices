@@ -1,4 +1,4 @@
-<p align="center"><strong>Hi, I’m Christopher.</strong> Pragmatic software engineer, Full-stack Developer, Curious Tinkerer, Trial &amp; Error enthusiast</p>
+<p align="center">Pragmatic software engineer, Full-stack Developer, Curious Tinkerer, Trial &amp; Error enthusiast</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" height="32" alt="PHP" title="PHP">&nbsp;&nbsp;
