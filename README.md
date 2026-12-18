@@ -14,33 +14,8 @@
 
 <h3 align="center">Command-line tools</h3>
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="190">
-        <br>
-        <a href="https://github.com/chrisquices/cli-frametag">
-          <img src="https://raw.githubusercontent.com/chrisquices/cli-frametag/main/src/img/logo.svg" height="48" alt="FrameTag"><br>
-          <strong>FrameTag</strong>
-        </a>
-        <br><sub>Image and video tagging</sub><br>&nbsp;
-      </td>
-      <td align="center" width="190">
-        <br>
-        <a href="https://github.com/chrisquices/cli-hearsay">
-          <img src="https://raw.githubusercontent.com/chrisquices/cli-hearsay/main/src/images/logo.svg" height="48" alt="HearSay"><br>
-          <strong>HearSay</strong>
-        </a>
-        <br><sub>Speech to text and back</sub><br>&nbsp;
-      </td>
-      <td align="center" width="190">
-        <br>
-        <a href="https://github.com/chrisquices/cli-supermotion">
-          <img src="https://raw.githubusercontent.com/chrisquices/cli-supermotion/main/src/images/logo.svg" height="48" alt="SuperMotion"><br>
-          <strong>SuperMotion</strong>
-        </a>
-        <br><sub>Video enhancement</sub><br>&nbsp;
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <a href="https://github.com/chrisquices/cli-frametag"><img src="./cards/frametag.svg" width="206" alt="FrameTag — Image and video tagging"></a>
+  <a href="https://github.com/chrisquices/cli-hearsay"><img src="./cards/hearsay.svg" width="206" alt="HearSay — Speech to text and back"></a>
+  <a href="https://github.com/chrisquices/cli-supermotion"><img src="./cards/supermotion.svg" width="206" alt="SuperMotion — Video enhancement"></a>
+</p>
