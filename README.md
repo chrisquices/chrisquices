@@ -1,6 +1,4 @@
-<h3 align="center">Hi, I’m Christopher.</h3>
-
-<p align="center">I build web apps and offline tools for working with images, video, and speech on macOS.</p>
+<p align="center"><strong>Hi, I’m Christopher.</strong> I’m a full-stack engineer who builds web apps and developer tools.</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" height="32" alt="PHP" title="PHP">&nbsp;&nbsp;
