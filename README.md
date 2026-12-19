@@ -15,7 +15,13 @@
   <img src="https://avatars.githubusercontent.com/u/32097581?v=4&amp;s=96" height="32" alt="Rector" title="Rector">
 </p>
 
-<h3 align="center">Command-line tools</h3>
+<h3 align="center">Apps</h3>
+
+<p align="center">
+  <a href="https://github.com/chrisquices/app-paragon"><img src="./cards/paragon.svg" width="206" alt="Paragon — File and media organizer"></a>
+</p>
+
+<h3 align="center">CLI Tools</h3>
 
 <p align="center">
   <a href="https://github.com/chrisquices/cli-frametag"><img src="./cards/frametag.svg" width="206" alt="FrameTag — Image and video tagging"></a>
