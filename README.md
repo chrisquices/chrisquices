@@ -1,6 +1,12 @@
-<p align="center">Pragmatic Software Engineer&nbsp;&nbsp;·&nbsp;&nbsp;Product-Minded Developer&nbsp;&nbsp;·&nbsp;&nbsp;Curious Tinkerer&nbsp;&nbsp;·&nbsp;&nbsp;Trial &amp; Error Enthusiast</p>
+<p align="center">
+  <img src="./badges/engineer.svg" height="28" alt="Pragmatic Software Engineer">&nbsp;
+  <img src="./badges/developer.svg" height="28" alt="Product-Minded Developer">&nbsp;
+  <img src="./badges/tinkerer.svg" height="28" alt="Curious Tinkerer">&nbsp;
+  <img src="./badges/enthusiast.svg" height="28" alt="Trial &amp; Error Enthusiast">
+</p>
 
 <p align="center">
+  <br>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" height="32" alt="PHP" title="PHP">&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" height="32" alt="Laravel" title="Laravel">&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" height="32" alt="HTML5" title="HTML5">&nbsp;&nbsp;
@@ -13,6 +19,7 @@
   <img src="https://raw.githubusercontent.com/phpstan/phpstan/2.4.x/website/src/images/logo.png" height="32" alt="PHPStan" title="PHPStan">&nbsp;&nbsp;
   <img src="https://avatars.githubusercontent.com/u/112171942?v=4&amp;s=96" height="32" alt="Larastan" title="Larastan">&nbsp;&nbsp;
   <img src="https://avatars.githubusercontent.com/u/32097581?v=4&amp;s=96" height="32" alt="Rector" title="Rector">
+  <br><br>
 </p>
 
 <h3 align="center">Apps</h3>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="28" viewBox="0 0 138 28" role="img" aria-labelledby="title">
+  <title id="title">Curious Tinkerer</title>
+  <style>
+    text { fill: #116329; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #7ee2b8; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="137" height="27" rx="13.5" fill="#2da67a" fill-opacity=".11" stroke="#2da67a" stroke-opacity=".4"/>
+  <circle cx="15" cy="14" r="3.5" fill="#2da67a"/>
+  <text x="75" y="18.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Curious Tinkerer</text>
+</svg>
