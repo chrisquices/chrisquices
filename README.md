@@ -18,7 +18,7 @@
 <h3 align="center">Apps</h3>
 
 <p align="center">
-  <a href="https://github.com/chrisquices/app-paragon"><img src="./cards/paragon.svg?v=08429b90" width="206" alt="Paragon — Personal automation workspace"></a>
+  <a href="https://github.com/chrisquices/app-paragon"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/7463b0d4159be51e2dfc27b606720b390a525209/cards/paragon.svg" width="206" alt="Paragon — Personal automation workspace"></a>
 </p>
 
 <h3 align="center">CLI Tools</h3>
