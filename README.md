@@ -18,13 +18,13 @@
 <h3 align="center">Apps</h3>
 
 <p align="center">
-  <a href="https://github.com/chrisquices/app-paragon"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/7463b0d4159be51e2dfc27b606720b390a525209/cards/paragon.svg" width="206" alt="Paragon — Personal automation workspace"></a>
+  <a href="https://github.com/chrisquices/app-paragon"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/paragon.svg" width="276" alt="Paragon — Personal automation workspace"></a>
 </p>
 
 <h3 align="center">CLI Tools</h3>
 
 <p align="center">
-  <a href="https://github.com/chrisquices/cli-frametag"><img src="./cards/frametag.svg" width="206" alt="FrameTag — Image and video tagging"></a>
-  <a href="https://github.com/chrisquices/cli-hearsay"><img src="./cards/hearsay.svg" width="206" alt="HearSay — Speech to text and back"></a>
-  <a href="https://github.com/chrisquices/cli-supermotion"><img src="./cards/supermotion.svg" width="206" alt="SuperMotion — Video enhancement"></a>
+  <a href="https://github.com/chrisquices/cli-frametag"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/frametag.svg" width="276" alt="FrameTag — Image and video tagging"></a>
+  <a href="https://github.com/chrisquices/cli-hearsay"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/hearsay.svg" width="276" alt="HearSay — Speech to text and back"></a>
+  <a href="https://github.com/chrisquices/cli-supermotion"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/supermotion.svg" width="276" alt="SuperMotion — Video enhancement"></a>
 </p>
