@@ -19,8 +19,9 @@
   <img src="https://raw.githubusercontent.com/phpstan/phpstan/2.4.x/website/src/images/logo.png" height="32" alt="PHPStan" title="PHPStan">&nbsp;&nbsp;
   <img src="https://avatars.githubusercontent.com/u/112171942?v=4&amp;s=96" height="32" alt="Larastan" title="Larastan">&nbsp;&nbsp;
   <img src="https://avatars.githubusercontent.com/u/32097581?v=4&amp;s=96" height="32" alt="Rector" title="Rector">
-  <br><br>
 </p>
+
+---
 
 <h3 align="center">Apps</h3>
 
