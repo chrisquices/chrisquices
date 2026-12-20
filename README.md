@@ -35,6 +35,7 @@
   <a href="https://github.com/chrisquices/cli-frametag"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/frametag.svg" width="276" alt="FrameTag — Image and video tagging"></a>
   <a href="https://github.com/chrisquices/cli-greymatter"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/greymatter.svg?v=c4c011e9" width="276" alt="GreyMatter — Visual, text and audio embeddings"></a>
   <a href="https://github.com/chrisquices/cli-hearsay"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/hearsay.svg" width="276" alt="HearSay — Speech to text and back"></a>
+  <a href="https://github.com/chrisquices/cli-lookalike"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/lookalike.svg" width="276" alt="LookAlike — Duplicate and near-duplicate files"></a>
   <a href="https://github.com/chrisquices/cli-metamorph"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/metamorph.svg" width="276" alt="MetaMorph — File metadata extraction and editing"></a>
   <a href="https://github.com/chrisquices/cli-supermotion"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/supermotion.svg" width="276" alt="SuperMotion — Video enhancement"></a>
 </p>
