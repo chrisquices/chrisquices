@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./badges/engineer.svg" height="28" alt="Pragmatic Software Engineer">&nbsp;
-  <img src="./badges/developer.svg" height="28" alt="Product-Minded Developer">&nbsp;
-  <img src="./badges/tinkerer.svg" height="28" alt="Curious Tinkerer">&nbsp;
-  <img src="./badges/enthusiast.svg" height="28" alt="Trial &amp; Error Enthusiast">
+  <img src="./badge-1.svg" height="28" alt="Pragmatic Software Engineer">&nbsp;
+  <img src="./badge-2.svg" height="28" alt="Product-Minded Developer">&nbsp;
+  <img src="./badge-3.svg" height="28" alt="Curious Tinkerer">&nbsp;
+  <img src="./badge-4.svg" height="28" alt="Trial &amp; Error Enthusiast">
 </p>
 
 <p align="center">
@@ -23,20 +23,8 @@
 
 ---
 
-<h3 align="center">Apps</h3>
-
-<p align="center">
-  <a href="https://github.com/chrisquices/app-paragon"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/paragon.svg" width="276" alt="Paragon — Personal automation workspace"></a>
-</p>
-
 <h3 align="center">CLI Tools</h3>
 
 <p align="center">
-  <a href="https://github.com/chrisquices/cli-bgone"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/bgone.svg" width="276" alt="BGone — Offline image background removal"></a>
-  <a href="https://github.com/chrisquices/cli-frametag"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/frametag.svg" width="276" alt="FrameTag — Image and video tagging"></a>
-  <a href="https://github.com/chrisquices/cli-greymatter"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/greymatter.svg?v=c4c011e9" width="276" alt="GreyMatter — Visual, text and audio embeddings"></a>
-  <a href="https://github.com/chrisquices/cli-hearsay"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/hearsay.svg" width="276" alt="HearSay — Speech to text and back"></a>
-  <a href="https://github.com/chrisquices/cli-lookalike"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/lookalike.svg" width="276" alt="LookAlike — Duplicate and near-duplicate files"></a>
-  <a href="https://github.com/chrisquices/cli-metamorph"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/metamorph.svg" width="276" alt="MetaMorph — File metadata extraction and editing"></a>
-  <a href="https://github.com/chrisquices/cli-supermotion"><img src="https://raw.githubusercontent.com/chrisquices/chrisquices/refs/heads/main/cards/supermotion.svg" width="276" alt="SuperMotion — Video enhancement"></a>
+  <a href="https://github.com/chrisquices/cli-sneakpeek"><img src="./card-cli-sneakpeek.svg" width="276" alt="SneakPeek — Offline file previews"></a>
 </p>
