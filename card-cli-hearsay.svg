@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276" height="162" viewBox="0 0 276 162" role="img" aria-labelledby="title desc">
+  <title id="title">HearSay</title>
+  <desc id="desc">Offline speech recognition and text-to-speech</desc>
+  <style>
+    .card { fill: #f6f8fa; stroke: #d1d9e0; }
+    .name { fill: #1f2328; }
+    .summary { fill: #59636e; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #161b22; stroke: #3d444d; }
+      .name { fill: #f0f6fc; }
+      .summary { fill: #b1bac4; }
+    }
+  </style>
+  <rect class="card" x="5.5" y="5.5" width="265" height="151" rx="20"/>
+  <image x="111" y="27" width="54" height="54" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDU4IiBoZWlnaHQ9IjIwNTgiIHZpZXdCb3g9IjAgMCAyMDU4IDIwNTgiPgo8cmVjdCBmaWxsPSIjNjVDNEY4IiB4PSIwIiB5PSI2MDgiIHdpZHRoPSIxNzciIGhlaWdodD0iNDAyIiByeD0iODguNSIvPgo8cmVjdCBmaWxsPSIjNjVDNEY4IiB4PSIyMDkiIHk9IjM4MCIgd2lkdGg9IjE3NyIgaGVpZ2h0PSI4NzIiIHJ4PSI4OC41Ii8+CjxyZWN0IGZpbGw9IiM2NUM0RjgiIHg9IjQxOCIgeT0iMTk2IiB3aWR0aD0iMTc3IiBoZWlnaHQ9IjEyNTQiIHJ4PSI4OC41Ii8+CjxyZWN0IGZpbGw9IiM2NUM0RjgiIHg9IjYyNyIgeT0iMjg5IiB3aWR0aD0iMTc3IiBoZWlnaHQ9IjEzNTYiIHJ4PSI4OC41Ii8+CjxyZWN0IGZpbGw9IiM2NUM0RjgiIHg9IjgzNiIgeT0iNDY2IiB3aWR0aD0iMTc3IiBoZWlnaHQ9IjEzOTgiIHJ4PSI4OC41Ii8+CjxyZWN0IGZpbGw9IiNGRDg1QUIiIHg9IjEwNDUiIHk9IjQ2NiIgd2lkdGg9IjE3NyIgaGVpZ2h0PSIxMzk4IiByeD0iODguNSIvPgo8cmVjdCBmaWxsPSIjRkQ4NUFCIiB4PSIxMjU0IiB5PSIyODkiIHdpZHRoPSIxNzciIGhlaWdodD0iMTM1NiIgcng9Ijg4LjUiLz4KPHJlY3QgZmlsbD0iI0ZEODVBQiIgeD0iMTQ2MyIgeT0iMTk2IiB3aWR0aD0iMTc3IiBoZWlnaHQ9IjEyNTQiIHJ4PSI4OC41Ii8+CjxyZWN0IGZpbGw9IiNGRDg1QUIiIHg9IjE2NzIiIHk9IjM4MCIgd2lkdGg9IjE3NyIgaGVpZ2h0PSI4NzIiIHJ4PSI4OC41Ii8+CjxyZWN0IGZpbGw9IiNGRDg1QUIiIHg9IjE4ODEiIHk9IjYwOCIgd2lkdGg9IjE3NyIgaGVpZ2h0PSI0MDIiIHJ4PSI4OC41Ii8+Cjwvc3ZnPg=="/>
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text class="name" x="138" y="105" font-size="17" font-weight="600">HearSay</text>
+    <text class="summary" x="138" y="127" font-size="13">Offline speech recognition and text-</text>
+    <text class="summary" x="138" y="143" font-size="13">to-speech</text>
+  </g>
+</svg>
