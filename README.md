@@ -26,5 +26,6 @@
 <h3 align="center">CLI Tools</h3>
 
 <p align="center">
+  <a href="https://github.com/chrisquices/cli-metamorph"><img src="./card-cli-metamorph.svg" width="276" alt="MetaMorph — Offline file metadata editing"></a>
   <a href="https://github.com/chrisquices/cli-sneakpeek"><img src="./card-cli-sneakpeek.svg" width="276" alt="SneakPeek — Offline file previews"></a>
 </p>
