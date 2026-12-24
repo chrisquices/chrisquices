@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276" height="162" viewBox="0 0 276 162" role="img" aria-labelledby="title desc">
+  <title id="title">LookAlike</title>
+  <desc id="desc">Offline duplicate file detection and comparison</desc>
+  <style>
+    .card { fill: #f6f8fa; stroke: #d1d9e0; }
+    .name { fill: #1f2328; }
+    .summary { fill: #59636e; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #161b22; stroke: #3d444d; }
+      .name { fill: #f0f6fc; }
+      .summary { fill: #b1bac4; }
+    }
+  </style>
+  <rect class="card" x="5.5" y="5.5" width="265" height="151" rx="20"/>
+  <image x="111" y="27" width="54" height="54" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgMTYwIDE2MCIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHJvbGU9ImltZyIgYXJpYS1sYWJlbGxlZGJ5PSJ0aXRsZSI+CiAgPHRpdGxlIGlkPSJ0aXRsZSI+TG9va0FsaWtlPC90aXRsZT4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iamFkZSIgeDE9IjAiIHkxPSIwIiB4Mj0iLjkiIHkyPSIxIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iIzI5REFDNyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwNzkzOTIiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8cGF0aCBpZD0ibWlycm9yIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik03MCA5QzQ3IDExIDI0IDIyIDEzIDQzQzIgNjQgMyA5NiAxMyAxMTdDMjQgMTM4IDQ3IDE0OSA3MCAxNTFDNzMgMTUxIDc2IDE0OSA3NiAxNDVWMTVDNzYgMTEgNzMgOSA3MCA5Wk01NyAzN0MzOCA0MiAyNSA1OSAyNSA4MFMzOCAxMTggNTcgMTIzWiIvPgogIDwvZGVmcz4KICA8ZyBmaWxsPSJ1cmwoI2phZGUpIj4KICAgIDx1c2UgeGxpbms6aHJlZj0iI21pcnJvciIvPgogICAgPHVzZSB4bGluazpocmVmPSIjbWlycm9yIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjAgMTYwKSByb3RhdGUoMTgwKSIvPgogIDwvZz4KICA8ZyBmaWxsPSIjMEJBQ0E2Ij4KICAgIDxlbGxpcHNlIGN4PSI0NyIgY3k9IjgwIiByeD0iMTEiIHJ5PSIxNyIvPgogICAgPGVsbGlwc2UgY3g9IjExMyIgY3k9IjgwIiByeD0iMTEiIHJ5PSIxNyIvPgogIDwvZz4KPC9zdmc+Cg=="/>
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text class="name" x="138" y="105" font-size="17" font-weight="600">LookAlike</text>
+    <text class="summary" x="138" y="127" font-size="13">Offline duplicate file detection and</text>
+    <text class="summary" x="138" y="143" font-size="13">comparison</text>
+  </g>
+</svg>
