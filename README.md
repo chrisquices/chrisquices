@@ -26,6 +26,7 @@
 <h3 align="center">CLI Tools</h3>
 
 <p align="center">
+  <a href="https://github.com/chrisquices/cli-bgone"><img src="./card-cli-bgone.svg" width="276" alt="BGone — Offline image background removal"></a>
   <a href="https://github.com/chrisquices/cli-frametag"><img src="./card-cli-frametag.svg" width="276" alt="FrameTag — Offline image and video tagging"></a>
   <a href="https://github.com/chrisquices/cli-greymatter"><img src="./card-cli-greymatter.svg" width="276" alt="GreyMatter — Offline visual, text and sound embeddings"></a>
   <a href="https://github.com/chrisquices/cli-hearsay"><img src="./card-cli-hearsay.svg" width="276" alt="HearSay — Offline speech recognition and text-to-speech"></a>
