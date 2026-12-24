@@ -33,4 +33,5 @@
   <a href="https://github.com/chrisquices/cli-lookalike"><img src="./card-cli-lookalike.svg" width="276" alt="LookAlike — Offline duplicate file detection and comparison"></a>
   <a href="https://github.com/chrisquices/cli-metamorph"><img src="./card-cli-metamorph.svg" width="276" alt="MetaMorph — Offline file metadata editing"></a>
   <a href="https://github.com/chrisquices/cli-sneakpeek"><img src="./card-cli-sneakpeek.svg" width="276" alt="SneakPeek — Offline file previews"></a>
+  <a href="https://github.com/chrisquices/cli-supermotion"><img src="./card-cli-supermotion.svg" width="276" alt="SuperMotion — Local video enhancement and stabilization"></a>
 </p>
