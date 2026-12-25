@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276" height="162" viewBox="0 0 276 162" role="img" aria-labelledby="title desc">
-  <title id="title">Manager</title>
+  <title id="title">Supervisor</title>
   <desc id="desc">Local CLI job scheduling and live progress</desc>
   <style>
     .card { fill: #f6f8fa; stroke: #d1d9e0; }
@@ -14,7 +14,7 @@
   <rect class="card" x="5.5" y="5.5" width="265" height="151" rx="20"/>
   <image x="111" y="27" width="54" height="54" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMzIyMzkiLz4KICA8cGF0aCBkPSJNMzIgMTZ2MTJIMTZ2MTdNMzIgMjh2MTdNMzIgMjhoMTZ2MTciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2VkZjdmZiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSIxNSIgcj0iNiIgZmlsbD0iI2VkZjdmZiIvPgogIDxnIGZpbGw9IiM0OWUwYjIiPjxjaXJjbGUgY3g9IjE2IiBjeT0iNDciIHI9IjUiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjQ3IiByPSI1Ii8+PGNpcmNsZSBjeD0iNDgiIGN5PSI0NyIgcj0iNSIvPjwvZz4KPC9zdmc+Cg=="/>
   <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text class="name" x="138" y="105" font-size="17" font-weight="600">Manager</text>
+    <text class="name" x="138" y="105" font-size="17" font-weight="600">Supervisor</text>
     <text class="summary" x="138" y="127" font-size="13">Local CLI job scheduling and live</text>
     <text class="summary" x="138" y="143" font-size="13">progress</text>
   </g>
