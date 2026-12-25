@@ -23,17 +23,11 @@
 
 ---
 
-<h3 align="center">CLI Tools</h3>
+<p align="center">
+  <img src="./workspace.svg" alt="Workspace connects CLI tools to Paragon and other apps.">
+</p>
 
 <p align="center">
-  <a href="https://github.com/chrisquices/cli-bgone"><img src="./card-cli-bgone.svg" width="276" alt="BGone — Offline image background removal"></a>
-  <a href="https://github.com/chrisquices/cli-frametag"><img src="./card-cli-frametag.svg" width="276" alt="FrameTag — Offline image and video tagging"></a>
-  <a href="https://github.com/chrisquices/cli-greymatter"><img src="./card-cli-greymatter.svg" width="276" alt="GreyMatter — Offline visual, text and sound embeddings"></a>
-  <a href="https://github.com/chrisquices/cli-hearsay"><img src="./card-cli-hearsay.svg" width="276" alt="HearSay — Offline speech recognition and text-to-speech"></a>
-  <a href="https://github.com/chrisquices/cli-lookalike"><img src="./card-cli-lookalike.svg" width="276" alt="LookAlike — Offline duplicate file detection and comparison"></a>
-  <a href="https://github.com/chrisquices/cli-metamorph"><img src="./card-cli-metamorph.svg" width="276" alt="MetaMorph — Offline file metadata editing"></a>
-  <a href="https://github.com/chrisquices/cli-sneakpeek"><img src="./card-cli-sneakpeek.svg" width="276" alt="SneakPeek — Offline file previews"></a>
-  <a href="https://github.com/chrisquices/cli-superlint"><img src="./card-cli-superlint.svg" width="276" alt="Superlint — Workspace, project and skill linting"></a>
-  <a href="https://github.com/chrisquices/cli-supermotion"><img src="./card-cli-supermotion.svg" width="276" alt="SuperMotion — Local video enhancement and stabilization"></a>
-  <a href="https://github.com/chrisquices/cli-supervisor"><img src="./card-cli-supervisor.svg" width="276" alt="Supervisor — Local CLI job scheduling and live progress"></a>
+  <a href="https://github.com/chrisquices/cli-bgone" title="Removes the background from photos and illustrations.">BGone</a> · <a href="https://github.com/chrisquices/cli-frametag" title="Tags images and videos by subject, character and visual style.">FrameTag</a> · <a href="https://github.com/chrisquices/cli-greymatter" title="Lets apps search media by meaning with phrases like “a train at night.”">GreyMatter</a> · <a href="https://github.com/chrisquices/cli-hearsay" title="Transcribes speech from a microphone and reads text aloud.">HearSay</a> · <a href="https://github.com/chrisquices/cli-lookalike" title="Finds duplicate files even after resizing or format changes.">LookAlike</a><br>
+  <a href="https://github.com/chrisquices/cli-metamorph" title="Reads and edits file metadata and extracts cover art.">MetaMorph</a> · <a href="https://github.com/chrisquices/cli-sneakpeek" title="Creates thumbnails, video previews and audio waveforms.">SneakPeek</a> · <a href="https://github.com/chrisquices/cli-superlint" title="Checks workspace rules and applies fixes.">Superlint</a> · <a href="https://github.com/chrisquices/cli-supermotion" title="Upscales video, reduces camera shake and smooths motion.">SuperMotion</a> · <a href="https://github.com/chrisquices/cli-supervisor" title="Schedules CLI jobs and streams live progress.">Supervisor</a>
 </p>
