@@ -34,5 +34,6 @@
   <a href="https://github.com/chrisquices/cli-manager"><img src="./card-cli-manager.svg" width="276" alt="Manager — Local CLI job scheduling and live progress"></a>
   <a href="https://github.com/chrisquices/cli-metamorph"><img src="./card-cli-metamorph.svg" width="276" alt="MetaMorph — Offline file metadata editing"></a>
   <a href="https://github.com/chrisquices/cli-sneakpeek"><img src="./card-cli-sneakpeek.svg" width="276" alt="SneakPeek — Offline file previews"></a>
+  <a href="https://github.com/chrisquices/cli-superlint"><img src="./card-cli-superlint.svg" width="276" alt="Superlint — Workspace, project and skill linting"></a>
   <a href="https://github.com/chrisquices/cli-supermotion"><img src="./card-cli-supermotion.svg" width="276" alt="SuperMotion — Local video enhancement and stabilization"></a>
 </p>
